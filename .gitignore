@@ -1,0 +1,10 @@
+build/
+*.o
+*.out
+*.exe
+*.log
+monitor
+run_tests
+*.tmp
+medicines.txt
+report.txt
